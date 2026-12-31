@@ -1,7 +1,7 @@
 {
   "name": "@kaptajn-kasper/brand",
-  "version": "1.0.0",
-  "description": "Kaptajn Kasper brand identity: design tokens (colour, typography), Figtree font and logos for apps.",
+  "version": "1.1.0",
+  "description": "Kaptajn Kasper brand identity: design tokens (colour, typography, spacing, radius), Figtree font and logos for apps.",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",

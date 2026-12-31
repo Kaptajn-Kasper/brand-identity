@@ -52,7 +52,7 @@ StyleDictionary.registerFormat({
     const scheme = (name) => all.filter((t) => isScheme(t) && t.path[1] === name);
     return `/* ${banner} */
 
-/* Brand constants: logo colours and typography. */
+/* Brand constants: logo colours, typography, spacing and corner radii. */
 :root {
 ${declarations(constant)}
 }

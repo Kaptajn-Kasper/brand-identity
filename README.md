@@ -1,13 +1,13 @@
 # Brand Identity
 
-The Kaptajn Kasper brand: colour palette, typography and logos. This repo is the
+The Kaptajn Kasper brand: colour palette, typography, spacing, corner radii and logos. This repo is the
 single source of truth for them. Apps consume it as the versioned npm package
 `@kaptajn-kasper/brand`; they do not copy hex codes or logo files.
 
 ```
 brand-board.svg          design source (Inkscape): logos + palette
 brand-assets/            logos exported from the board (SVG with outlined text, 1024px PNG)
-tokens/*.json            design tokens, W3C DTCG format: colour + typography
+tokens/*.json            design tokens, W3C DTCG format: colour, typography, spacing, radius
 scripts/build.mjs        tokens + assets -> dist/ (Style Dictionary)
 scripts/export-logos.sh  brand-board.svg -> brand-assets/
 ```
@@ -45,6 +45,11 @@ want only part of that, import `fonts.css` or `tokens.css` on their own.
 .cta {
   background: var(--kk-color-primary);
   color: var(--kk-color-on-primary);
+  padding: var(--kk-space-2) var(--kk-space-6);
+  border-radius: var(--kk-radius-md);
+  font-size: var(--kk-text-label-size);
+  line-height: var(--kk-text-label-line-height);
+  font-weight: var(--kk-text-label-weight);
 }
 ```
 
@@ -64,12 +69,14 @@ $header-bg: brand.$kk-color-brand-teal-850;
 ### TypeScript: PrimeNG presets, maps, canvas
 
 ```ts
-import { color, font } from '@kaptajn-kasper/brand';
+import { color, font, space, text } from '@kaptajn-kasper/brand';
 
 color.light.primary;          // '#003c45'
 color.dark.onPrimary;         // '#00363f'
 color.brand.purple[200];      // '#d0b1e3'
 font.family.brand.join(', '); // 'Figtree, system-ui, …'
+space[4];                     // '16px'
+text.bodySmall.lineHeight;    // '20px'
 ```
 
 Values are typed as literals. For example, a PrimeNG preset:
@@ -173,9 +180,40 @@ both schemes.
 1.1), shipped as a variable font (weights 300–900, latin and latin-ext). The
 wordmark is set in SemiBold (600).
 
+## Scales
+
+**Text styles:** each has a `-size`, `-line-height` and `-weight` token, for
+example `--kk-text-body-size`. Sizes are in px.
+
+| Style | Size/line | Weight | Use |
+|---|---|---|---|
+| `text-display` | 45/52 | 600 | One per page at most: landing and hero titles. |
+| `text-headline` | 32/40 | 600 | Page title. |
+| `text-headline-small` | 24/32 | 600 | Section heading, dialog title. |
+| `text-title` | 20/28 | 600 | Card or panel title. |
+| `text-title-small` | 16/24 | 600 | List group heading, emphasised row. |
+| `text-body` | 16/24 | 400 | Default reading text and form input. |
+| `text-body-small` | 14/20 | 400 | Dense interface text, table cells, help text. |
+| `text-label` | 14/20 | 500 | Buttons, tabs and field labels. |
+| `text-caption` | 12/16 | 500 | Smallest size: badges, timestamps and metadata. |
+
+**Spacing:** a 4px grid. The number is the multiplier, so `--kk-space-4` is
+16px. The steps are 1, 2, 3, 4, 6, 8, 12 and 16.
+
+**Corner radius:** in px. Do not apply these to logo files, whose corners are
+already drawn.
+
+| Token | Value | Use |
+|---|---|---|
+| `radius-sm` | 4 | Badges, checkboxes, small tags. |
+| `radius-md` | 8 | Buttons, inputs, menus. |
+| `radius-lg` | 12 | Cards and panels. |
+| `radius-xl` | 16 | Dialogs and sheets. |
+| `radius-full` | 9999 | Avatars, switches and filter chips. |
+
 ## Changing the brand
 
-- **Colours or fonts:** edit `tokens/*.json`.
+- **Colours, fonts or scales:** edit `tokens/*.json`.
 - **Logos:** edit `brand-board.svg` in Inkscape, then run
   `npm run export-logos`. This needs Inkscape and the Figtree font installed.
   Commit the regenerated files in `brand-assets/`.
