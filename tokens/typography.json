@@ -38,5 +38,143 @@
         "$value": 800
       }
     }
+  },
+  "text": {
+    "$description": "Text styles. Each has a size, line height and weight.",
+    "display": {
+      "$description": "One per page at most: landing and hero titles.",
+      "size": {
+        "$type": "dimension",
+        "$value": "45px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "52px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      }
+    },
+    "headline": {
+      "$description": "Page title.",
+      "size": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      }
+    },
+    "headline-small": {
+      "$description": "Section heading, dialog title.",
+      "size": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      }
+    },
+    "title": {
+      "$description": "Card or panel title.",
+      "size": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      }
+    },
+    "title-small": {
+      "$description": "List group heading, emphasised row.",
+      "size": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      }
+    },
+    "body": {
+      "$description": "Default reading text and form input.",
+      "size": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}"
+      }
+    },
+    "body-small": {
+      "$description": "Dense interface text, table cells, help text.",
+      "size": {
+        "$type": "dimension",
+        "$value": "14px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}"
+      }
+    },
+    "label": {
+      "$description": "Buttons, tabs and field labels.",
+      "size": {
+        "$type": "dimension",
+        "$value": "14px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.medium}"
+      }
+    },
+    "caption": {
+      "$description": "Smallest size: badges, timestamps and metadata.",
+      "size": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.medium}"
+      }
+    }
   }
 }

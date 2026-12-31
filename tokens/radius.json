@@ -1,0 +1,26 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "$description": "Corner radii. Not for logo files, whose corners are already drawn.",
+    "sm": {
+      "$value": "4px",
+      "$description": "Badges, checkboxes, small tags."
+    },
+    "md": {
+      "$value": "8px",
+      "$description": "Buttons, inputs, menus."
+    },
+    "lg": {
+      "$value": "12px",
+      "$description": "Cards and panels."
+    },
+    "xl": {
+      "$value": "16px",
+      "$description": "Dialogs and sheets."
+    },
+    "full": {
+      "$value": "9999px",
+      "$description": "Avatars, switches and filter chips."
+    }
+  }
+}

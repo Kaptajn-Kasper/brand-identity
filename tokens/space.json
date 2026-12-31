@@ -1,0 +1,38 @@
+{
+  "space": {
+    "$type": "dimension",
+    "$description": "Spacing on a 4px grid. The name is the multiplier: space.4 is 16px.",
+    "1": {
+      "$value": "4px",
+      "$description": "Icon to its label, badge padding."
+    },
+    "2": {
+      "$value": "8px",
+      "$description": "Between related items; vertical padding in a button."
+    },
+    "3": {
+      "$value": "12px",
+      "$description": "Input padding, compact cards."
+    },
+    "4": {
+      "$value": "16px",
+      "$description": "Default card padding and gap; phone page margin."
+    },
+    "6": {
+      "$value": "24px",
+      "$description": "Horizontal padding in a button, roomy cards, grid gaps."
+    },
+    "8": {
+      "$value": "32px",
+      "$description": "Between groups; desktop page margin."
+    },
+    "12": {
+      "$value": "48px",
+      "$description": "Between page sections."
+    },
+    "16": {
+      "$value": "64px",
+      "$description": "Around a hero or a major break."
+    }
+  }
+}
