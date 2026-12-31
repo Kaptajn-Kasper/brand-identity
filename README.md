@@ -19,7 +19,7 @@ scripts/export-logos.sh  brand-board.svg -> brand-assets/
 Install a released version (see [Releases](../../releases)):
 
 ```sh
-npm install https://github.com/Kaptajn-Kasper/brand-identity/releases/download/v1.0.0/kaptajn-kasper-brand-1.0.0.tgz
+npm install https://github.com/Kaptajn-Kasper/brand-identity/releases/download/v1.1.0/kaptajn-kasper-brand-1.1.0.tgz
 ```
 
 The tarball URL needs no registry login and no `git`, so it works in `npm ci`
